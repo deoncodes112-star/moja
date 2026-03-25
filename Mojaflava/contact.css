@@ -1,0 +1,103 @@
+/* 🌍 GLOBAL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  background: url('images/backgrou.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* 🔴 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: rgba(0,0,0,0.8);
+}
+
+.back-btn {
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 📍 CONTACT SECTION */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+}
+
+.contact h2 {
+  font-size: 35px;
+  margin-bottom: 40px;
+}
+
+/* 🧱 LAYOUT */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* 📄 INFO */
+.contact-info {
+  max-width: 300px;
+  text-align: left;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+/* 📱 WHATSAPP BUTTON */
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* 📝 FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+
+/* 🔘 BUTTON */
+.contact-form button {
+  padding: 12px;
+  border: none;
+  background: red;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: darkred;
+}
